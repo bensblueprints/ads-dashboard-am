@@ -1,0 +1,1 @@
+{"id":"/assets/index-dr58mnik.js","path":"/assets/index-dr58mnik.js","sha":"331eee77b90c8d0ac251ba59cac54b166a27d0e2","mime_type":"application/javascript","size":237758,"site_id":"94004f3c-3d4a-45e7-b371-40f3eec9c629","deploy_id":"6984ad66705a1036056213e5"}
